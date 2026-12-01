@@ -1,7 +1,6 @@
 ﻿using System;
 using System.Collections.Generic;
 using System.Diagnostics;
-using System.Runtime.CompilerServices;
 
 namespace AdventOfCode
 {
@@ -15,10 +14,11 @@ namespace AdventOfCode
             "2023" => "TwentyThree",
             "2024" => "TwentyFour",
             "2025" => "TwentyFive",
+            "2026" => "TwentySix",
             _ => null,
         };
 
-        public static string CurrentYearNumber = "2025";
+        public static string CurrentYearNumber = "2026";
 
         static void Main(string[] args)
 		{
