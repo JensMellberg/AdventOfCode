@@ -7,7 +7,9 @@ namespace AdventOfCode.TwentyTwo
 {
 	public class Problem14 : ObjectProblem<StoneLine>
 	{
-		public override void Solve(IEnumerable<StoneLine> testData)
+        public override SolvedStatus SolvedStatus => SolvedStatus.TwoStars;
+
+        public override void Solve(IEnumerable<StoneLine> testData)
 		{
 			var input = testData.ToList();
 			var field = Matrix.InitWithStartValue(180, 1000, false);

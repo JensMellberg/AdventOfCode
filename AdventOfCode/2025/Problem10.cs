@@ -6,6 +6,8 @@ namespace AdventOfCode.TwentyFive
 {
     public class Problem10 : StringProblem
     {
+        public override SolvedStatus SolvedStatus => SolvedStatus.OneStar;
+
         public override void Solve(IEnumerable<string> testData)
         {
             var boolMachineConfigs = new List<MachineConfig>();

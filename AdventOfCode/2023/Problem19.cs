@@ -7,6 +7,8 @@ namespace AdventOfCode.TwentyThree
 {
     public class Problem19 : StringProblem
     {
+        public override SolvedStatus SolvedStatus => SolvedStatus.TwoStars;
+
         private class Range
         {
             public int Start { get; set; }

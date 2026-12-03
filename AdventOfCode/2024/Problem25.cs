@@ -1,17 +1,11 @@
-﻿using System;
-using System.Collections.Generic;
-using System.ComponentModel;
-using System.Data.SqlTypes;
-using System.Diagnostics;
-using System.Diagnostics.SymbolStore;
+﻿using System.Collections.Generic;
 using System.Linq;
-using System.Net.Http.Headers;
-using System.Text;
 
 namespace AdventOfCode.TwentyFour
 {
     public class Problem25 : GroupedObjectProblem<KeyOrLock, StringParsable>
     {
+        public override SolvedStatus SolvedStatus => SolvedStatus.TwoStars;
 
         public override void Solve(IEnumerable<KeyOrLock> testInput)
         {

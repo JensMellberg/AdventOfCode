@@ -6,6 +6,8 @@ namespace AdventOfCode.TwentyFive
 {
     public class Problem5 : StringProblem
     {
+        public override SolvedStatus SolvedStatus => SolvedStatus.TwoStars;
+
         protected override EmptyStringBehavior EmptyStringBehavior => EmptyStringBehavior.Keep;
         public override void Solve(IEnumerable<string> testData)
         {

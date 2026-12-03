@@ -1,13 +1,13 @@
 ﻿using System;
 using System.Collections.Generic;
 using System.Linq;
-using System.Runtime.CompilerServices;
-using System.Security;
 
 namespace AdventOfCode.TwentyFour
 {
     public class Problem21 : StringProblem
     {
+        public override SolvedStatus SolvedStatus => SolvedStatus.TwoStars;
+
         public static Dictionary<char, (int x, int y)> keyPadDict = new Dictionary<char, (int x, int y)>()
         {
             {'^', (1, 0) },

@@ -7,7 +7,9 @@ namespace AdventOfCode.TwentyTwo
 {
 	public class Problem11 : StringProblem
 	{
-		public static bool DoDivide = true;
+        public override SolvedStatus SolvedStatus => SolvedStatus.TwoStars;
+
+        public static bool DoDivide = true;
 
 		public static int DivisorProduct { get; set; }
 		public override void Solve(IEnumerable<string> testData)

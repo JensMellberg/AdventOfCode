@@ -1,11 +1,11 @@
-﻿using System;
-using System.Collections.Generic;
+﻿using System.Collections.Generic;
 using System.Linq;
 
 namespace AdventOfCode.Twenty
 {
     public class Problem1 : IntegerProblem
     {
+        public override SolvedStatus SolvedStatus => SolvedStatus.TwoStars;
 
         public override void Solve(IEnumerable<int> testData)
         {

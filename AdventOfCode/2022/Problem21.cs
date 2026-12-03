@@ -7,7 +7,9 @@ namespace AdventOfCode.TwentyTwo
 {
 	public class Problem21 : ObjectProblem<Monkey>
 	{
-		public override void Solve(IEnumerable<Monkey> testData)
+        public override SolvedStatus SolvedStatus => SolvedStatus.TwoStars;
+
+        public override void Solve(IEnumerable<Monkey> testData)
 		{
 			var input = testData.ToList();
 			var monkeysByName = input.ToDictionary(x => x.Name, x => x);

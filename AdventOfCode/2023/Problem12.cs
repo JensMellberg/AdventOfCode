@@ -7,6 +7,8 @@ namespace AdventOfCode.TwentyThree
 {
     public class Problem12 : ObjectProblem<SpringRow>
     {
+        public override SolvedStatus SolvedStatus => SolvedStatus.TwoStars;
+
         protected override TabBehavior TabBehavior => TabBehavior.Reject;
 
         public static IDictionary<(string, string), long> memory = new Dictionary<(string, string), long>();

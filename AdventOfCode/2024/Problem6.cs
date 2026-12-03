@@ -1,14 +1,12 @@
-﻿using System;
-using System.Collections.Generic;
-using System.ComponentModel;
-using System.Data.SqlTypes;
+﻿using System.Collections.Generic;
 using System.Linq;
-using System.Net.Http.Headers;
 
 namespace AdventOfCode.TwentyFour
 {
     public class Problem6 : StringProblem
     {
+        public override SolvedStatus SolvedStatus => SolvedStatus.TwoStars;
+
         public override void Solve(IEnumerable<string> testInput)
         {
             var matrix = Matrix.FromTestInput<char>(testInput);

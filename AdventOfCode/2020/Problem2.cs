@@ -8,6 +8,8 @@ namespace AdventOfCode.Twenty
     {
         protected override string Pattern => "¤min¤-¤max¤ ¤letter¤: ¤password¤";
 
+        public override SolvedStatus SolvedStatus => SolvedStatus.TwoStars;
+
         public override void Solve(IEnumerable<(int min, int max, char letter, string password)> testData)
         {
             var validCount = 0;

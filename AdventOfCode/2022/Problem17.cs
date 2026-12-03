@@ -7,7 +7,9 @@ namespace AdventOfCode.TwentyTwo
 {
 	public class Problem17 : StringProblem
 	{
-		public override void Solve(IEnumerable<string> testData)
+        public override SolvedStatus SolvedStatus => SolvedStatus.TwoStars;
+
+        public override void Solve(IEnumerable<string> testData)
 		{
 			var counter = 0;
 			var pointer = 0;

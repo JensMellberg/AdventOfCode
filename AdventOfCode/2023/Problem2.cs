@@ -6,6 +6,8 @@ namespace AdventOfCode.TwentyThree
 {
     public class Problem2 : ObjectProblem<CubeGame>
     {
+        public override SolvedStatus SolvedStatus => SolvedStatus.TwoStars;
+
         public IDictionary<string, int> AllowAmountPerColor = new Dictionary<string, int> { { "red", 12 }, { "green", 13 }, { "blue", 14} };
         public override void Solve(IEnumerable<CubeGame> testData)
         {

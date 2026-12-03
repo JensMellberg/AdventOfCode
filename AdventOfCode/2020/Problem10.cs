@@ -6,6 +6,7 @@ namespace AdventOfCode.Twenty
 {
     public class Problem10 : IntegerProblem
     {
+        public override SolvedStatus SolvedStatus => SolvedStatus.TwoStars;
         public override void Solve(IEnumerable<int> testData)
         {
             var adapters = testData.OrderBy(x => x).ToList();

@@ -8,6 +8,8 @@ namespace AdventOfCode.TwentyThree
 {
     public class Problem23 : StringProblem
     {
+        public override SolvedStatus SolvedStatus => SolvedStatus.TwoStars;
+
         protected override TabBehavior TabBehavior => TabBehavior.Reject;
 
         private HashSet<int> NeccessaryNodes = new HashSet<int>();

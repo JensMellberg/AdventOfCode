@@ -7,7 +7,9 @@ namespace AdventOfCode.TwentyTwo
 {
 	public class Problem9 : ObjectProblem<Instruction>
 	{
-		public override void Solve(IEnumerable<Instruction> testData)
+        public override SolvedStatus SolvedStatus => SolvedStatus.TwoStars;
+
+        public override void Solve(IEnumerable<Instruction> testData)
 		{
 			this.SolveOnce(testData, 2);
 			this.SolveOnce(testData, 10);

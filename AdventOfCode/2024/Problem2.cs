@@ -1,12 +1,12 @@
 ﻿using System;
 using System.Collections.Generic;
 using System.Linq;
-using System.Net.Http.Headers;
 
 namespace AdventOfCode.TwentyFour
 {
     public class Problem2 : ObjectProblem<ReportData>
     {
+        public override SolvedStatus SolvedStatus => SolvedStatus.TwoStars;
         public override void Solve(IEnumerable<ReportData> testData)
         {
             var safeCount = testData.Count(x => x.IsSafe());

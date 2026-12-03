@@ -8,6 +8,8 @@ namespace AdventOfCode.TwentyThree
 {
     public class Problem9 : ObjectProblem<SensorHistory>
     {
+        public override SolvedStatus SolvedStatus => SolvedStatus.TwoStars;
+
         public override void Solve(IEnumerable<SensorHistory> testData)
         {
             this.PrintResult(testData.Sum(x => x.LastValue()));

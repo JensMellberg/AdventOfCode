@@ -1,17 +1,12 @@
-﻿using System;
-using System.Collections.Generic;
-using System.ComponentModel;
-using System.Data.SqlTypes;
-using System.Diagnostics;
-using System.Diagnostics.SymbolStore;
+﻿using System.Collections.Generic;
 using System.Linq;
-using System.Net.Http.Headers;
-using System.Text;
 
 namespace AdventOfCode.TwentyFour
 {
     public class Problem23 : PatternProblem<(string comp1, string comp2)>
     {
+        public override SolvedStatus SolvedStatus => SolvedStatus.TwoStars;
+
         protected override string Pattern => "¤comp1¤-¤comp2¤";
 
         public override void Solve(IEnumerable<(string comp1, string comp2)> testInput)

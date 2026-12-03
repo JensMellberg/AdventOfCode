@@ -1,17 +1,13 @@
 ﻿using System;
 using System.Collections.Generic;
-using System.ComponentModel;
-using System.Data.SqlTypes;
-using System.Diagnostics;
-using System.Diagnostics.SymbolStore;
 using System.Linq;
-using System.Net.Http.Headers;
-using System.Text;
 
 namespace AdventOfCode.TwentyFour
 {
     public class Problem13 : PatternProblem<(long x, long y)>
     {
+        public override SolvedStatus SolvedStatus => SolvedStatus.TwoStars;
+
         private const int ACost = 3;
         private const int BCost = 1;
         private const long CostAdjustment = 10000000000000;

@@ -6,6 +6,8 @@ namespace AdventOfCode.TwentyThree
 {
     public class Problem1 : StringProblem
     {
+        public override SolvedStatus SolvedStatus => SolvedStatus.TwoStars;
+
         private string[] Numbers = { "zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine" };
         public override void Solve(IEnumerable<string> testData)
         {

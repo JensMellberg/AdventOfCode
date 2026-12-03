@@ -6,6 +6,8 @@ namespace AdventOfCode.Twenty
 {
     public class Problem19 : SplitProblem<(int nbr, string ruleText), StringParsable>
     {
+        public override SolvedStatus SolvedStatus => SolvedStatus.OneStar;
+
         protected override string FirstPattern => "¤nbr¤: ¤ruleText¤";
         protected override void Solve(IEnumerable<(int nbr, string ruleText)> ruleInput, IEnumerable<StringParsable> input)
         {

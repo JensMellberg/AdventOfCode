@@ -6,6 +6,8 @@ namespace AdventOfCode.TwentyThree
 {
     public class Problem4 : ObjectProblem<LotteryCard>
     {
+        public override SolvedStatus SolvedStatus => SolvedStatus.TwoStars;
+
         public override void Solve(IEnumerable<LotteryCard> testData)
         {
             var list = testData.ToList();

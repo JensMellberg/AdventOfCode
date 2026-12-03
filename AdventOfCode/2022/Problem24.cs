@@ -12,7 +12,9 @@ namespace AdventOfCode.TwentyTwo
 
 		public int Height { get; set; }
 
-		public override void Solve(IEnumerable<string> testData)
+        public override SolvedStatus SolvedStatus => SolvedStatus.TwoStars;
+
+        public override void Solve(IEnumerable<string> testData)
 		{
 			var input = testData.Skip(1).SkipLast(1).Select(x => x.Substring(1, x.Length - 2)).ToList();
 			this.Height = input.Count;

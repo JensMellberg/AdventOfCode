@@ -1,14 +1,13 @@
 ﻿using System;
 using System.Collections.Generic;
 using System.Linq;
-using System.Reflection;
-using System.Xml.Linq;
-using System.Xml.Schema;
 
 namespace AdventOfCode.TwentyThree
 {
     public class Problem21 : StringProblem
     {
+        public override SolvedStatus SolvedStatus => SolvedStatus.TwoStars;
+
         protected override TabBehavior TabBehavior => TabBehavior.Reject;
 
         private Func<Point, Matrix<char>> GenerateNewMatrix;

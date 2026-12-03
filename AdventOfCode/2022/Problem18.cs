@@ -7,7 +7,9 @@ namespace AdventOfCode.TwentyTwo
 {
 	public class Problem18 : ObjectProblem<Cube>
 	{
-		public override void Solve(IEnumerable<Cube> testData)
+        public override SolvedStatus SolvedStatus => SolvedStatus.TwoStars;
+
+        public override void Solve(IEnumerable<Cube> testData)
 		{
 			var input = testData.ToList();
 			var total = 0;

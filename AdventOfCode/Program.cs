@@ -1,12 +1,15 @@
 ﻿using System;
 using System.Collections.Generic;
 using System.Diagnostics;
+using System.IO;
 
 namespace AdventOfCode
 {
 	class Program
 	{
-        public static string CurrentYear => CurrentYearNumber switch
+        public static string CurrentYear => YearToString(CurrentYearNumber);
+
+        public static string YearToString(string year) => year switch
         {
             "2020" => "Twenty",
             "2021" => "TwentyOne",
@@ -17,6 +20,8 @@ namespace AdventOfCode
             "2026" => "TwentySix",
             _ => null,
         };
+
+        public static string FirstYearNumber = "2020";
 
         public static string CurrentYearNumber = "2026";
 
@@ -56,6 +61,10 @@ namespace AdventOfCode
                     Console.Clear();
                     Console.WriteLine(WelcomeText);
                 }
+                else if (tokens[0].Equals("-generatereadme", StringComparison.OrdinalIgnoreCase))
+                {
+                    GenerateReadMe();
+                }
                 else
 				{
                     int? testIndex = null;
@@ -71,6 +80,58 @@ namespace AdventOfCode
 				}
             }
 		}
+
+        static void GenerateReadMe()
+        {
+            var readMe = new List<string>();
+
+            for (var year = int.Parse(FirstYearNumber); year <= int.Parse(CurrentYearNumber); year++)
+            {
+                var yearNumber = year.ToString();
+                var yearName = YearToString(year.ToString());
+
+                if (yearName == null)
+                {
+                    continue;
+                }
+
+                readMe.Add($"# {year}");
+                readMe.Add("");
+                var daysForYear = year >= 2025 ? 12 : 25;
+
+                for (int day = 1; day <= daysForYear; day++)
+                {
+                    var className = $"AdventOfCode.{yearName}.Problem{day}";
+                    var type = Type.GetType(className);
+
+                    if (type == null)
+                    {
+                        continue;
+                    }
+
+                    var instance = Activator.CreateInstance(type);
+                    var statusProperty = type.GetProperty("SolvedStatus");
+
+                    var status = statusProperty.GetValue(instance) as SolvedStatus?;
+
+                    var stars = status switch
+                    {
+                        SolvedStatus.Unsolved => "☆ ☆",
+                        SolvedStatus.OneStar => "⭐ ☆",
+                        SolvedStatus.TwoStars => "⭐ ⭐",
+                        _ => "☆ ☆"
+                    };
+
+                    readMe.Add($"- Day {day}: {stars}");
+                }
+
+                readMe.Add("");
+            }
+
+            var projectRoot = Path.GetFullPath(Path.Combine(AppContext.BaseDirectory, "..", "..", "..", ".."));
+            var path = Path.Combine(projectRoot, "README.md");
+            File.WriteAllLines(path, readMe);
+        }
 
         static void BenchMark()
 		{

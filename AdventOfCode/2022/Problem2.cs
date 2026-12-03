@@ -7,7 +7,9 @@ namespace AdventOfCode.TwentyTwo
 {
 	public class Problem2 : ObjectProblem<RoundResult>
 	{
-		public override void Solve(IEnumerable<RoundResult> testData)
+        public override SolvedStatus SolvedStatus => SolvedStatus.TwoStars;
+
+        public override void Solve(IEnumerable<RoundResult> testData)
 		{
 			this.PrintResult(testData.Sum(x => x.PlayerScore));
 			this.PrintResult(testData.Sum(x => x.SmartScore()));

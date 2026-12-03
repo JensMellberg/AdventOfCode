@@ -1,19 +1,12 @@
 ﻿using System;
 using System.Collections.Generic;
-using System.ComponentModel;
-using System.ComponentModel.DataAnnotations;
-using System.Data.SqlTypes;
-using System.Diagnostics;
-using System.Diagnostics.SymbolStore;
 using System.Linq;
-using System.Net.Http.Headers;
-using System.Runtime.CompilerServices;
-using System.Text;
-
 namespace AdventOfCode.TwentyFour
 {
     public class Problem17 : SplitProblem<(string register, long value), (string temp, ListParsable<int> list)>
     {
+        public override SolvedStatus SolvedStatus => SolvedStatus.TwoStars;
+
         protected override string FirstPattern => "Register ¤register¤: ¤value¤";
 
         protected override string SecondPattern => "¤temp¤: ¤list¤";

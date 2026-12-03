@@ -6,6 +6,8 @@ namespace AdventOfCode.TwentyThree
 {
     public class Problem3 : StringProblem
     {
+        public override SolvedStatus SolvedStatus => SolvedStatus.TwoStars;
+
         protected override TabBehavior TabBehavior => TabBehavior.Reject;
 
         public override void Solve(IEnumerable<string> testData)

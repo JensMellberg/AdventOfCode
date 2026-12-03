@@ -8,6 +8,8 @@ namespace AdventOfCode.TwentyThree
 {
     public class Problem7 : ObjectProblem<CardHand>
     {
+        public override SolvedStatus SolvedStatus => SolvedStatus.TwoStars;
+
         public override void Solve(IEnumerable<CardHand> testData)
         {
             var orderedData = testData.ToList();

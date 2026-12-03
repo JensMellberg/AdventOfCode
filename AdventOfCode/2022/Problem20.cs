@@ -7,7 +7,9 @@ namespace AdventOfCode.TwentyTwo
 {
 	public class Problem20 : ObjectProblem<MixNumber>
 	{
-		public const long Key = 811589153;
+        public override SolvedStatus SolvedStatus => SolvedStatus.TwoStars;
+
+        public const long Key = 811589153;
 		public override void Solve(IEnumerable<MixNumber> testData)
 		{
 			var input = testData.ToList();

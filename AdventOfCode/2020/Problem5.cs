@@ -6,6 +6,8 @@ namespace AdventOfCode.Twenty
 {
     public class Problem5 : StringProblem
     {
+        public override SolvedStatus SolvedStatus => SolvedStatus.TwoStars;
+
         public override void Solve(IEnumerable<string> testData)
         {
             var highestId = 0;

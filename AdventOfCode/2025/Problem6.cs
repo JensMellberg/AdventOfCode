@@ -7,6 +7,8 @@ namespace AdventOfCode.TwentyFive
 {
     public class Problem6 : StringProblem
     {
+        public override SolvedStatus SolvedStatus => SolvedStatus.TwoStars;
+
         public override void Solve(IEnumerable<string> testData)
         {
             var testDataList = testData.ToList();

@@ -1,18 +1,13 @@
 ﻿using System;
 using System.Collections.Generic;
-using System.ComponentModel;
-using System.Data.SqlTypes;
-using System.Diagnostics;
-using System.Diagnostics.SymbolStore;
 using System.Linq;
-using System.Net.Http.Headers;
-using System.Text;
-using AdventOfCode.TwentyTwo;
 
 namespace AdventOfCode.TwentyFour
 {
     public class Problem15 : StringProblem
     {
+        public override SolvedStatus SolvedStatus => SolvedStatus.TwoStars;
+
         protected override TabBehavior TabBehavior => TabBehavior.Reject;
 
         public override void Solve(IEnumerable<string> testInput)

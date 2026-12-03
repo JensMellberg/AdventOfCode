@@ -12,6 +12,8 @@ namespace AdventOfCode.TwentyFour
 {
     public class Problem14 : PatternProblem<Robot>
     {
+        public override SolvedStatus SolvedStatus => SolvedStatus.TwoStars;
+
         protected override string Pattern => "p=¤X¤,¤Y¤ v=¤VelocityX¤,¤VelocityY¤";
 
         public override void Solve(IEnumerable<Robot> testInput)

@@ -6,6 +6,8 @@ namespace AdventOfCode.TwentyThree
 {
     public class Problem24 : ObjectProblem<HailStone>
     {
+        public override SolvedStatus SolvedStatus => SolvedStatus.OneStar;
+
         protected override TabBehavior TabBehavior => TabBehavior.Reject;
 
         private const long MinIntersect = 200000000000000;

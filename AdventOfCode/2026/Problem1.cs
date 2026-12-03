@@ -5,6 +5,8 @@ namespace AdventOfCode.TwentySix
 {
     public class Problem1 : IntegerProblem
     {
+        public override SolvedStatus SolvedStatus => SolvedStatus.TwoStars;
+
         public override void Solve(IEnumerable<int> testData)
         {
             var groupedTestData = testData.GroupBy(x => x).ToList();

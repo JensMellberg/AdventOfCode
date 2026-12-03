@@ -6,6 +6,8 @@ namespace AdventOfCode.Twenty
 {
     public class Problem15 : ObjectProblem<ListParsable<int>>
     {
+        public override SolvedStatus SolvedStatus => SolvedStatus.TwoStars;
+
         public override void Solve(IEnumerable<ListParsable<int>> testData)
         {
             var numbers = testData.First().Values;

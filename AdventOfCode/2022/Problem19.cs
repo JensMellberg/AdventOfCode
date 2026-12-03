@@ -9,7 +9,9 @@ namespace AdventOfCode.TwentyTwo
 {
 	public class Problem19 : ObjectProblem<BluePrint>
 	{
-		public override void Solve(IEnumerable<BluePrint> testData)
+        public override SolvedStatus SolvedStatus => SolvedStatus.TwoStars;
+
+        public override void Solve(IEnumerable<BluePrint> testData)
 		{
 			this.PrintResult(testData.Select(x => ResultWithBluePrint(x, 24, x.Id)).Sum());
 			this.PrintResult(testData.Take(3).Select(x => ResultWithBluePrint(x, 32, 1)).Aggregate((a, b) => a * b));

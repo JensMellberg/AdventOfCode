@@ -1,18 +1,13 @@
 ﻿using System;
 using System.Collections.Generic;
-using System.ComponentModel;
-using System.Data.SqlTypes;
-using System.Diagnostics;
-using System.Diagnostics.SymbolStore;
 using System.Linq;
-using System.Net.Http.Headers;
-using System.Reflection;
-using System.Text;
 
 namespace AdventOfCode.TwentyFour
 {
     public class Problem24 : SplitProblem<ConstantGate, LogicGate>
     {
+        public override SolvedStatus SolvedStatus => SolvedStatus.TwoStars;
+
         protected override TabBehavior TabBehavior => TabBehavior.Reject;
         protected override string FirstPattern => "¤Name¤: ¤Value¤";
 

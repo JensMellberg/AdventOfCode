@@ -6,6 +6,8 @@ namespace AdventOfCode.TwentyThree
 {
     public class Problem25 : StringProblem
     {
+        public override SolvedStatus SolvedStatus => SolvedStatus.OneStar;
+
         protected override TabBehavior TabBehavior => TabBehavior.Reject;
 
         private Dictionary<string, Component> Components = new Dictionary<string, Component>();

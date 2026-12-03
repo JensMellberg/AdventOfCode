@@ -7,6 +7,8 @@ namespace AdventOfCode.TwentyFour
 {
     public class Problem22 : IntegerProblem
     {
+        public override SolvedStatus SolvedStatus => SolvedStatus.TwoStars;
+
         public override void Solve(IEnumerable<int> testData)
         {
             this.PrintResult(testData.Sum(x => GetXthNumber(x, 2000)));

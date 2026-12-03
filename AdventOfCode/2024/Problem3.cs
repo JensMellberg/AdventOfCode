@@ -1,12 +1,11 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Net.Http.Headers;
+﻿using System.Collections.Generic;
 
 namespace AdventOfCode.TwentyFour
 {
     public class Problem3 : StringProblem
     {
+        public override SolvedStatus SolvedStatus => SolvedStatus.TwoStars;
+
         public override void Solve(IEnumerable<string> testData)
         {
             const string Mul = "mul(";

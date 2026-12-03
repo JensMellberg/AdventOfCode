@@ -7,7 +7,9 @@ namespace AdventOfCode.TwentyTwo
 {
 	public class Problem4 : ObjectProblem<SectionPair>
 	{
-		public override void Solve(IEnumerable<SectionPair> testData)
+        public override SolvedStatus SolvedStatus => SolvedStatus.TwoStars;
+
+        public override void Solve(IEnumerable<SectionPair> testData)
 		{
 			this.PrintResult(testData.Sum(x => x.OneRangeContainsOther() ? 1 : 0));
 			this.PrintResult(testData.Sum(x => x.OneRangeOverlapsOther() ? 1 : 0));

@@ -6,6 +6,8 @@ namespace AdventOfCode.TwentyFive
 {
     public class Problem8 : PatternProblem<(int x, int y, int z)>
     {
+        public override SolvedStatus SolvedStatus => SolvedStatus.TwoStars;
+
         protected override string Pattern => "¤x¤,¤y¤,¤z¤";
 
         public override void Solve(IEnumerable<(int x, int y, int z)> testData)

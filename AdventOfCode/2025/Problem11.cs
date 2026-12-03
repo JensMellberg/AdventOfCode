@@ -8,6 +8,8 @@ namespace AdventOfCode.TwentyFive
     {
         protected override string Pattern => "¤from¤: ¤to¤";
 
+        public override SolvedStatus SolvedStatus => SolvedStatus.TwoStars;
+
         public override void Solve(IEnumerable<(string from, string to)> testData)
         {
             var deviceConnections = testData.ToDictionary(x => x.from, x => x.to.Split(' ').ToList());

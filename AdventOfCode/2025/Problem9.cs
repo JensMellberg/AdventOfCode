@@ -7,6 +7,8 @@ namespace AdventOfCode.TwentyFive
 {
     public class Problem9 : ObjectProblem<Point>
     {
+        public override SolvedStatus SolvedStatus => SolvedStatus.OneStar;
+
         public override void Solve(IEnumerable<Point> testData)
         {
             long maxArea = 0;

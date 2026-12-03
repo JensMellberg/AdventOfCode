@@ -7,7 +7,9 @@ namespace AdventOfCode.TwentyTwo
 {
 	public class Problem23 : StringProblem
 	{
-		public override void Solve(IEnumerable<string> testData)
+        public override SolvedStatus SolvedStatus => SolvedStatus.TwoStars;
+
+        public override void Solve(IEnumerable<string> testData)
 		{
 			var occupiedPositions = new HashSet<string>();
 			var elves = ParseInput(testData.ToList(), occupiedPositions);

@@ -7,7 +7,9 @@ namespace AdventOfCode.TwentyTwo
 {
 	public class Problem22 : StringProblem
 	{
-		public override void Solve(IEnumerable<string> testData)
+        public override SolvedStatus SolvedStatus => SolvedStatus.TwoStars;
+
+        public override void Solve(IEnumerable<string> testData)
 		{
 			var inputMaze = testData.ToList();
 			var instructions = ParseInstructions(inputMaze.Last());

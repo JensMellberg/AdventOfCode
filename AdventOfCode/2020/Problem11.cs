@@ -6,6 +6,7 @@ namespace AdventOfCode.Twenty
 {
     public class Problem11 : StringProblem
     {
+        public override SolvedStatus SolvedStatus => SolvedStatus.TwoStars;
         public override void Solve(IEnumerable<string> testData)
         {
             var seats = Matrix.FromTestInput<char>(testData);

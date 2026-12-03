@@ -1,7 +1,6 @@
 ﻿using System;
 using System.Collections.Generic;
 using System.Linq;
-using System.Text;
 
 namespace AdventOfCode
 {
@@ -12,6 +11,8 @@ namespace AdventOfCode
 		protected virtual EmptyStringBehavior EmptyStringBehavior => EmptyStringBehavior.Reject;
 
         protected virtual TabBehavior TabBehavior => TabBehavior.Keep;
+
+		public virtual SolvedStatus SolvedStatus => SolvedStatus.Unsolved;
 
         public abstract void Solve(IEnumerable<T> testData);
 
@@ -80,6 +81,13 @@ namespace AdventOfCode
 		Reject,
 		Keep
 	}
+
+    public enum SolvedStatus
+    {
+        Unsolved,
+        OneStar,
+		TwoStars
+    }
 
     public enum TabBehavior
     {

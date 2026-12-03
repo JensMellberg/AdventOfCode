@@ -8,6 +8,8 @@ namespace AdventOfCode.Twenty
 {
     public class Problem4 : GroupedObjectProblem<Passport, PassportLine>
     {
+        public override SolvedStatus SolvedStatus => SolvedStatus.TwoStars;
+
         public override void Solve(IEnumerable<Passport> testData)
         {
             var validCount = 0;

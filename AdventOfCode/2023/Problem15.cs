@@ -7,6 +7,8 @@ namespace AdventOfCode.TwentyThree
 {
     public class Problem15 : StringProblem
     {
+        public override SolvedStatus SolvedStatus => SolvedStatus.TwoStars;
+
         public override void Solve(IEnumerable<string> testData)
         {
             var sequence = testData.Single().Split(',');

@@ -5,6 +5,8 @@ namespace AdventOfCode.TwentyFive
 {
     public class Problem4 : StringProblem
     {
+        public override SolvedStatus SolvedStatus => SolvedStatus.TwoStars;
+
         public override void Solve(IEnumerable<string> testData)
         {
             var matrix = Matrix.FromTestInput<bool>(testData, x => x == '@');

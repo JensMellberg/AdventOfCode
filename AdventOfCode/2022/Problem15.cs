@@ -7,7 +7,9 @@ namespace AdventOfCode.TwentyTwo
 {
 	public class Problem15 : ObjectProblem<Sensor>
 	{
-		public override void Solve(IEnumerable<Sensor> testData)
+        public override SolvedStatus SolvedStatus => SolvedStatus.TwoStars;
+
+        public override void Solve(IEnumerable<Sensor> testData)
 		{
 			const int yLine = 2000000;
 			var result = new List<int>();

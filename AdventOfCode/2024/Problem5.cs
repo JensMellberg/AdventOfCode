@@ -1,13 +1,12 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Data.SqlTypes;
+﻿using System.Collections.Generic;
 using System.Linq;
-using System.Net.Http.Headers;
 
 namespace AdventOfCode.TwentyFour
 {
     public class Problem5 : SplitProblem<OrderRule, ProducePages>
     {
+        public override SolvedStatus SolvedStatus => SolvedStatus.TwoStars;
+
         protected override string FirstPattern => "¤First¤|¤Second¤";
         protected override void Solve(IEnumerable<OrderRule> rules, IEnumerable<ProducePages> pages)
         {

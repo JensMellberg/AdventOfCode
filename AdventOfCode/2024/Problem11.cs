@@ -6,6 +6,8 @@ namespace AdventOfCode.TwentyFour
 {
     public class Problem11 : ObjectProblem<StoneList>
     {
+        public override SolvedStatus SolvedStatus => SolvedStatus.TwoStars;
+
         public static Dictionary<(long startValue, int blinksLeft), long> Results = new Dictionary<(long startValue, int blinksLeft), long>(); 
         public override void Solve(IEnumerable<StoneList> testData)
         {

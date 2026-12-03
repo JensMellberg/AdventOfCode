@@ -6,6 +6,8 @@ namespace AdventOfCode.Twenty
 {
     public class Problem9 : LongProblem
     {
+        public override SolvedStatus SolvedStatus => SolvedStatus.TwoStars;
+
         public override void Solve(IEnumerable<long> testData)
         {
             var testList = testData.ToList();

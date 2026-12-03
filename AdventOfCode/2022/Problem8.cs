@@ -7,7 +7,9 @@ namespace AdventOfCode.TwentyTwo
 {
 	public class Problem8 : StringProblem
 	{
-		public override void Solve(IEnumerable<string> testData)
+        public override SolvedStatus SolvedStatus => SolvedStatus.TwoStars;
+
+        public override void Solve(IEnumerable<string> testData)
 		{
 			var matrix = Matrix.FromTestInput<int>(testData);
 			var visibleTrees = Matrix.InitWithStartValue(matrix.RowCount, matrix.ColumnCount, false);

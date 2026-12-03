@@ -6,6 +6,8 @@ namespace AdventOfCode.Twenty
 {
     public class Problem13 : StringProblem
     {
+        public override SolvedStatus SolvedStatus => SolvedStatus.OneStar;
+
         public override void Solve(IEnumerable<string> testData)
         {
             var time = int.Parse(testData.First());

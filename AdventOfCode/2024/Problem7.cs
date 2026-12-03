@@ -1,13 +1,12 @@
-﻿using System;
-using System.Collections.Generic;
+﻿using System.Collections.Generic;
 using System.Linq;
-using System.Net.Http.Headers;
-using System.Reflection;
 
 namespace AdventOfCode.TwentyFour
 {
     public class Problem7 : ObjectProblem<Equation>
     {
+        public override SolvedStatus SolvedStatus => SolvedStatus.TwoStars;
+
         public override void Solve(IEnumerable<Equation> testData)
         {
             this.PrintResult(testData.Where(x => x.IsSolvable()).Sum(x => x.result));

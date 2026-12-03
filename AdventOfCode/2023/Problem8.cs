@@ -6,6 +6,8 @@ namespace AdventOfCode.TwentyThree
 {
     public class Problem8 : StringProblem
     {
+        public override SolvedStatus SolvedStatus => SolvedStatus.TwoStars;
+
         protected override TabBehavior TabBehavior => TabBehavior.Reject;
         public static IDictionary<(string, long), (long, string)> StepsFromIndex = new Dictionary<(string, long), (long, string)>();
         public static HashSet<(string, long)> reserved = new HashSet<(string, long)>();

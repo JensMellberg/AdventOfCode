@@ -8,6 +8,8 @@ namespace AdventOfCode.TwentyThree
 {
     public class Problem18 : ObjectProblem<DigInstruction>
     {
+        public override SolvedStatus SolvedStatus => SolvedStatus.OneStar;
+
         protected override TabBehavior TabBehavior => TabBehavior.Reject;
 
         public override void Solve(IEnumerable<DigInstruction> testData)

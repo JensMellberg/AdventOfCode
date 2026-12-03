@@ -5,7 +5,9 @@ using System.Linq;
 namespace AdventOfCode.TwentyFour
 {
     public class Problem12 : StringProblem
-    { 
+    {
+        public override SolvedStatus SolvedStatus => SolvedStatus.TwoStars;
+
         public override void Solve(IEnumerable<string> testData)
         {
             var matrix = Matrix.FromTestInput<char>(testData);
